@@ -1,0 +1,70 @@
+
+
+.inter-fonts {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  /* font-weight: <weight>; */
+  font-style: normal;
+}
+.raleway-fonts {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  /* font-weight: <weight>; */
+  font-style: normal;
+}
+.butt-primary{
+  font-weight: 700;
+  padding:10px 30px ;
+  background-color: #4E47FF;
+  color:#FFFFFF ;
+  border-style: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+                        /* header */
+.header{
+  background-image: url(../Assets/Hero-bg.png);
+
+}
+.navigation-tital{
+  margin: 0px 100px;
+    padding: 10px 0px;
+    
+}
+
+.navigation-tital ul{
+    display: flex;
+    list-style-type: none;
+    justify-content: space-between;
+    align-items: center;
+    font-size:35px ;
+   font-weight: bold;
+   color: #4E47FF;
+    
+}
+/* .navigation-tital ul li{
+  font-size:35px ;
+  font-width:700px ;
+} */
+ .banner{
+  margin: 160px 265px 0px 265px;
+  text-align: center;
+  padding-bottom: 160px;
+ }
+ /* .butt-banner{
+  padding-bottom: 150px;
+ } */
+ .banner-title{
+  font-size: 65px;
+  font-weight: 900;
+  margin-bottom: 35px;
+ }

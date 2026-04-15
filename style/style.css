@@ -255,3 +255,26 @@ footer input[type="email"] , footer input[type="text"], footer textarea{
   width: 100%;
 }
 
+.footer-logo{
+  padding-top:100px ;
+  text-align: center;
+}
+.button-div{
+ justify-content: center;
+ gap:40px ;
+}
+.footer-logo h1{
+
+  font-size: 100px;
+  font-weight: 900;
+color: #4E47FF;
+}
+.footer-logo p{
+  /* padding-top:  10px; */
+  color: rgba(137, 135, 161, 1);
+}
+.button-div{
+  color:rgba(137, 135, 161, 1);
+}
+
+
